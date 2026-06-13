@@ -12,31 +12,31 @@ const pages = [
 {
 title:"I'm Soooo Sorry 🥺",
 msg:"I never wanted to hurt you 😭❤️",
-img:"assets/cat2.gif"
+img:"cat2.gif"
 },
 
 {
 title:"Please Forgive Me ❤️",
 msg:"You mean so much to me 🥺💕",
-img:"assets/cat3.gif"
+img:"cat3.gif"
 },
 
 {
 title:"One More Chance 😭",
 msg:"I promise I'll be better ❤️",
-img:"assets/cat1.gif"
+img:"cat1.gif"
 },
 
 {
 title:"Pleaseeeee ❤️",
 msg:"Don't stay angry 🥺",
-img:"assets/cat2.gif"
+img:"cat2.gif"
 },
 
 {
 title:"I Love You ❤️",
 msg:"You're really special to me 💕",
-img:"assets/cat3.gif"
+img:"cat3.gif"
 }
 
 ];
@@ -76,7 +76,7 @@ yesBtn.addEventListener("click",()=>{
 
 document.querySelector(".container").innerHTML = `
 
-<img src="assets/cat3.gif"
+<img src="cat3.gif"
 style="width:250px;border-radius:20px;">
 
 <h1 style="color:#ff2d75;">
